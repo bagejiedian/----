@@ -1,0 +1,33 @@
+{
+  "name": "bage-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一个基于 Next.js + SQLite 的完整个人博客系统，含独立管理后台",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "github-slugger": "2.0.0",
+    "highlight.js": "11.12.0",
+    "marked": "18.4.0",
+    "marked-highlight": "2.2.4",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "xss": "^1.0.17"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.4",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

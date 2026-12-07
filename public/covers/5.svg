@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0c4a6e"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <radialGradient id="r" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#ffffff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect width="1200" height="800" fill="url(#p)"/>
+  <circle cx="260" cy="150" r="300" fill="url(#r)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M470 260c-50 0-60 20-60 60v40c0 40-14 60-60 70 46 10 60 30 60 70v40c0 40 10 60 60 60"/>
+    <path d="M730 260c50 0 60 20 60 60v40c0 40 14 60 60 70-46 10-60 30-60 70v40c0 40-10 60-60 60"/>
+  </g>
+  <g font-family="'JetBrains Mono', Consolas, monospace" fill="#ffffff" opacity=".85">
+    <text x="600" y="430" font-size="84" text-anchor="middle">TS</text>
+  </g>
+  <rect x="120" y="120" width="160" height="12" rx="6" fill="#ffffff" opacity=".6"/>
+  <rect x="120" y="650" width="230" height="8" rx="4" fill="#ffffff" opacity=".2"/>
+</svg>
